@@ -1,64 +1,136 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <title>Shef Kramer</title>
-    <link rel="stylesheet" href="style.css">
-    </head>
-  <body>
-    <header>
-      <h1>Вкусно и натурально: доставка полуфабрикатов</h1>
-      <p>Только натуральные продукты, честный состав, быстрая доставка</p>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event-Taste — кейтеринг в Санкт-Петербурге</title>
+  <meta name="description" content="Кейтеринг и доставка домашней еды. Натуральные продукты, авторская подача.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-    <div class="container">
-      <section class="menu-grid">
-        <!-- Карточка 1: Сырники -->
-        <article class="product-card">
-          <img src="images/syrniki.jpg" alt="Сырники" class="product-img">
-          <h2 class="product-title">Сырники классические</h2>
-          <p class="product-price">280 ₽ / порция</p>
-          <p class="product-desc">Нежные сырники из свежего творога, без искусственных добавок. Просто разогрейте — и наслаждайтесь домашним вкусом.</p>
-          <button onclick="alert('Спасибо! Мы свяжемся с вами для оформления заказа.')">Заказать</button>
-        </article>
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <a href="#" class="logo">Event-Taste</a>
+    <nav class="nav" id="nav">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#contacts" class="btn btn-outline">Оставить заявку</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
 
-        <!-- Карточка 2: Лазанья -->
-        <article class="product-card">
-          <img src="images/lazagna.jpg" alt="Лазанья" class="product-img">
-          <h2 class="product-title">Лазанья мясная</h2>
-          <p class="product-price">490 ₽ / 400 г</p>
-          <p class="product-desc">Сочная лазанья с соусом болоньезе и сыром. Заморожена по технологии шоковой заморозки — сохраняет вкус и текстуру.</p>
-          <button onclick="alert('Спасибо! Мы свяжемся с вами для оформления заказа.')">Заказать</button>
-        </article>
-      </section>
-<section class="about-section">
-        <div class="container">
-        </div>
-  </body>
-</html>
-<section class="about-section">
-  <div class="container">
-    <h2 class="section-title">О нас</h2>
-    <div class="about-grid">
+  <!-- Первый экран со слайдером -->
+  <section class="hero">
+    <div class="hero-slide active" style="background-image:url('img/hero-1.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('img/hero-2.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Кейтеринг · Санкт-Петербург</p>
+      <h1>Праздник, который<br>начинается со вкуса</h1>
+      <p class="hero-text">Готовим из натуральных продуктов и привозим вовремя — от домашнего ужина до банкета на 100 гостей.</p>
+      <a href="#contacts" class="btn">Рассчитать стоимость</a>
+    </div>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- О нас -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-img"><img src="img/about.jpg" alt="Наша кухня"></div>
       <div class="about-text">
-        <p>Шеф-повар с 20 летним стажем. Открывал много успешных и ренатбельных проектов. Теперь решил взять сам за себя.</p>
-        <p>Всё начинается с выбора продуктов: мы лично проверяем поставщиков и не работаем с теми, кто предлагает замороженное сырьё сомнительного качества. В составе наших блюд — только понятные ингредиенты, которые можно найти на обычной кухне.</p>
-        <p>Наша цель — чтобы вы могли быстро и вкусно накормить семью, не тратя полдня на готовку. Просто разогрейте — и наслаждайтесь домашним вкусом.</p>
-      </div>
-      <div class="about-stats">
-        <div class="stat-item">
-          <span class="stat-number">5+</span>
-          <span class="stat-label">лет опыта в домашней кулинарии</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">100%</span>
-          <span class="stat-label">натуральные ингредиенты</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">24/7</span>
-          <span class="stat-label">приём заказов</span>
+        <p class="section-tag">О нас</p>
+        <h2>Кухня, которой доверяют</h2>
+        <p>Мы — небольшая команда поваров. Готовим без лишней химии, из продуктов, которые проверяем лично. Каждое блюдо — такое, какое поставили бы на свой семейный стол.</p>
+        <div class="about-stats">
+          <div><strong>5+</strong><span>лет на кухне</span></div>
+          <div><strong>100%</strong><span>натуральные продукты</span></div>
+          <div><strong>300+</strong><span>проведённых событий</span></div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- Меню -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <p class="section-tag">Меню</p>
+      <h2>Что мы готовим</h2>
+      <div class="menu-grid">
+        <article class="card">
+          <img src="img/dish-1.jpg" alt="Лазанья болоньезе">
+          <div class="card-body">
+            <div class="card-line"><h3>Лазанья болоньезе</h3><span class="price">1 200 ₽</span></div>
+            <p>Паста, говяжий соус, соус бешамель. 6 порций, разогрев 25 минут.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/dish-2.jpg" alt="Сырники">
+          <div class="card-body">
+            <div class="card-line"><h3>Сырники домашние</h3><span class="price">450 ₽</span></div>
+            <p>Творог 9%, ваниль, джем из местных ягод. 10 штук в упаковке.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/dish-3.jpg" alt="Канапе">
+          <div class="card-body">
+            <div class="card-line"><h3>Канапе ассорти</h3><span class="price">890 ₽</span></div>
+            <p>Набор из 20 канапе для фуршета. Подача на деревянных шпажках.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/dish-4.jpg" alt="Горячее">
+          <div class="card-body">
+            <div class="card-line"><h3>Горячее на банкет</h3><span class="price">от 750 ₽/чел.</span></div>
+            <p>Мясо или рыба с гарниром. Обсуждаем меню под ваше событие.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <p class="section-tag">Галерея</p>
+      <h2>Как это выглядит</h2>
+      <div class="gallery-grid">
+        <img src="img/dish-1.jpg" alt="">
+        <img src="img/dish-2.jpg" alt="">
+        <img src="img/dish-3.jpg" alt="">
+        <img src="img/dish-4.jpg" alt="">
+        <img src="img/dish-5.jpg" alt="">
+        <img src="img/dish-6.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="section contacts" id="contacts">
+    <div class="container contacts-grid">
+      <div>
+        <p class="section-tag">Контакты</p>
+        <h2>Обсудим ваше событие?</h2>
+        <p>Позвоните или напишите — расскажем меню и посчитаем стоимость за 15 минут.</p>
+        <p class="contact-line"><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+        <p class="contact-line"><a href="https://t.me/ваш_ник">Telegram</a> · <a href="https://wa.me/79001234567">WhatsApp</a></p>
+      </div>
+      <form class="form" action="send.php" method="POST">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <textarea name="message" rows="4" placeholder="Опишите событие: дата, гости, пожелания"></textarea>
+        <button class="btn" type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">© 2026 Event-Taste</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
